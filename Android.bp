@@ -34,6 +34,7 @@ cc_library_headers {
     export_include_dirs: ["."],
     host_supported: true,
     vendor_available: true,
+    product_available: true,
     sdk_version: "current",
 }
 
@@ -41,6 +42,7 @@ cc_defaults {
     name: "libruy_defaults",
     host_supported: true,
     vendor_available: true,
+    product_available: true,
     srcs: [
         "ruy/allocator.cc",
         "ruy/apply_multiplier.cc",
